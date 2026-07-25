@@ -141,7 +141,7 @@ Tailor the evaluation configuration in `args.py` to suit your needs:
 Our work focuses on evaluating LLMs capability on legal consultation, rather than replacing human judges or being directly used in real-world decision-making applications. In practical use, human judges should act as the final safeguard to maintain fairness and mitigate the potential harms related to algorithms. **All resources are for scientific research only**.
 
 ## Dataset Access
-The LeCoDe dataset is available for non-commercial scientific research purposes upon request. To apply, please complete and sign the [Dataset Access Application and Use Agreement](./app_agreement/LeCoDe_Dataset_Access_Application.pdf) and send it to **yuanwk@zju.edu.cn** using your institutional email address.
+The LeCoDe dataset is available for non-commercial scientific research purposes upon request. To apply, please complete and sign the [Dataset Access Application and Use Agreement](./app_agreement/LeCoDe Dataset Access Application and Use Agreement.pdf) and send it to **yuanwk@zju.edu.cn** using your institutional email address.
 
 Email subject: **[LeCoDe Dataset Application] Your Name - Institution**.
 
