@@ -1,6 +1,8 @@
 # LeCoDe: Legal Consultation Dialogue Benchmark
 This repository contains the source code for LeCoDe, a comprehensive benchmark dataset for legal consultation dialogue evaluation.
 
+🎉 Our paper **LeCoDe: A Benchmark Dataset for Interactive Legal Consultation Dialogue Evaluation** has been accepted to **ACL 2026 (Main Conference, Long Papers)**.
+
 ## ✨ Overview
 LeCoDe is designed to evaluate the capabilities of Large Language Models (LLMs) in legal consultation scenarios through multi-turn dialogues.
 
